@@ -26,6 +26,12 @@ Explore my data analytics projects here:
 
 🔗 [Data Analytics Portfolio](https://github.com/SemdiankinaHalyna/Portfolio)
 
+## 📫 Contact
+
+📧 Email: semdyankinah@gmail.com
+
+💼 LinkedIn: [Halyna Semdiankina](https://www.linkedin.com/in/halyna-semdiankina-006387299/)
+
 <!--
 Check out my [Portfolio](https://github.com/SemdiankinaHalyna/Portfolio) for all of my projects, skills, certificates, and achievements. 
 
