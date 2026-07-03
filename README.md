@@ -1,6 +1,4 @@
-### Hi there! Welcome to my Github Profile! 👋
-
-I'm a Data Analyst with experience in healthcare, finance, and operations analytics.
+**Hi, I'm Halyna, a Data Analyst with experience in healthcare, finance, and operations analytics.**
 
 To me, data is evidence. That's why I chose Data Analytics. I enjoy answering business questions by relying on facts rather than assumptions. What motivates me most is knowing that the insights gained from data analysis help businesses make well-informed decisions and have a real impact.
 
