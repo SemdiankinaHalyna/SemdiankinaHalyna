@@ -1,5 +1,9 @@
 ### Hi there! Welcome to my Github Profile! 👋
 
+I'm a Data Analyst with experience in healthcare, finance, and operations analytics.
+
+To me, data is evidence. That's why I chose Data Analytics. I enjoy answering business questions by relying on facts rather than assumptions. What motivates me most is knowing that the insights gained from data analysis help businesses make well-informed decisions and have a real impact.
+
 Check out my [Portfolio](https://github.com/SemdiankinaHalyna/Portfolio) for all of my projects, micro-projects, skills, certificates, and achievements. 
 <!--
 **SemdiankinaHalyna/SemdiankinaHalyna** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
