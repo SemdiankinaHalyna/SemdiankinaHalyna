@@ -20,6 +20,12 @@ To me, data is evidence. That's why I chose Data Analytics. I enjoy answering bu
 
 **Version Control:** Git
 
+## 📂 Portfolio
+
+Explore my data analytics projects here:
+
+🔗 [Data Analytics Portfolio](https://github.com/SemdiankinaHalyna/Portfolio)
+
 <!--
 Check out my [Portfolio](https://github.com/SemdiankinaHalyna/Portfolio) for all of my projects, skills, certificates, and achievements. 
 
