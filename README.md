@@ -2,9 +2,29 @@
 
 To me, data is evidence. That's why I chose Data Analytics. I enjoy answering business questions by relying on facts rather than assumptions. What motivates me most is knowing that the insights gained from data analysis help businesses make well-informed decisions and have a real impact.
 
-Check out my [Portfolio](https://github.com/SemdiankinaHalyna/Portfolio) for all of my projects, skills, certificates, and achievements. 
+## 🛠 Tech Stack
+
+**Programming:** SQL, Python
+
+**Data Collection:** Selenium, BeautifulSoup
+
+**Data Processing:** Pandas, NumPy, Power Query
+
+**Machine Learning:** Scikit-learn, PyTorch
+
+**Natural Language Processing:** Hugging Face Transformers, Sentence Transformers, BERTopic
+
+**Clustering:** K-Means, HDBSCAN
+
+**Data Visualization:** Matplotlib, Plotly, Excel
+
+**Version Control:** Git
+
 <!--
+Check out my [Portfolio](https://github.com/SemdiankinaHalyna/Portfolio) for all of my projects, skills, certificates, and achievements. 
+
 **SemdiankinaHalyna/SemdiankinaHalyna** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
 
 Here are some ideas to get you started:
 
