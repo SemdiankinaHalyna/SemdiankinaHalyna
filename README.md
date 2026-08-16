@@ -16,7 +16,7 @@ To me, data is evidence. That's why I chose Data Analytics. I enjoy answering bu
 
 **Clustering:** K-Means, HDBSCAN
 
-**Data Visualization:** Matplotlib, Plotly, Excel
+**Data Visualization:** Matplotlib, Plotly, Excel, Power BI
 
 **Version Control:** Git
 
