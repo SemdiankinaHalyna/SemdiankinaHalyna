@@ -1,6 +1,11 @@
-**Hi, I'm Halyna, a Data Analyst with experience in healthcare, finance, and operations analytics.**
+**Hi, I'm Halyna, a Data Analyst with a background in finance and experience working with data in healthcare and manufacturing.**
 
-To me, data is evidence. That's why I chose Data Analytics. I enjoy answering business questions by relying on facts rather than assumptions. What motivates me most is knowing that the insights gained from data analysis help businesses make well-informed decisions and have a real impact.
+To me, data is evidence. I enjoy building reports and dashboards that turn raw data into a clear story, but I don't stop at reporting the numbers: I strive to understand the "why" behind the data and use those insights to inform business decisions.
+
+I translate complex findings into plain language that helps answer the question: "What's next?"
+
+I have a solid mathematical background and understand key algorithms and concepts in Machine Learning. This allows me to go beyond descriptive and exploratory analytics and also work on tasks such as building models and making predictions.
+
 
 ## 🛠 Tech Stack
 
