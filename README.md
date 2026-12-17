@@ -4,26 +4,26 @@ To me, data is evidence. I enjoy building reports and dashboards that turn raw d
 
 I translate complex findings into plain language that helps answer the question: "What's next?"
 
-I have a solid mathematical background and understand key algorithms and concepts in Machine Learning. This allows me to go beyond descriptive and exploratory analytics and also work on tasks such as building models and making predictions.
-
+I have a solid mathematical background and understand key algorithms and concepts in Machine Learning. This allows me to go beyond descriptive and exploratory analytics and also work on predictive tasks.
 
 ## 🛠 Tech Stack
 
-**Programming:** SQL, Python
+**SQL:** Complex queries, aggregations, JOINs, CTEs, window functions
 
-**Data Collection:** Selenium, BeautifulSoup
+**Python:** Pandas, NumPy
 
-**Data Processing:** Pandas, NumPy, Power Query
+**Excel:** PivotTables, Excel Tables, formulas, conditional formatting
 
-**Machine Learning:** Scikit-learn, PyTorch
+**Power BI:** Power Query, DAX, data modeling, dashboards
 
-**Natural Language Processing:** Hugging Face Transformers, Sentence Transformers, BERTopic
+**Data Visualization:** Matplotlib, Plotly, Power BI
 
-**Clustering:** K-Means, HDBSCAN
+**Machine Learning:** Scikit-learn, CatBoost, LightGBM, PyTorch, NLP
 
-**Data Visualization:** Matplotlib, Plotly, Excel, Power BI
+**Web Scraping:** Selenium, BeautifulSoup
 
 **Version Control:** Git
+
 
 ## 📂 Portfolio
 
