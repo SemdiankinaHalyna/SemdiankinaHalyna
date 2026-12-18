@@ -25,12 +25,6 @@ I have a solid mathematical background and understand key algorithms and concept
 **Version Control:** Git
 
 
-## 📂 Portfolio
-
-Explore my data analytics projects here:
-
-🔗 [Data Analytics Portfolio](https://github.com/SemdiankinaHalyna/Portfolio)
-
 ## 📫 Contact
 
 📧 Email: semdyankinah@gmail.com
